@@ -1,0 +1,265 @@
+#logo {
+position: absolute;
+    width: 140px;
+        margin-left: 0px;
+margin-top: 0px;
+z-index: 4;
+}
+
+#IMG1 {
+position: absolute;
+    width: 280px;
+        margin-left: 10px;
+margin-top: 20px;
+z-index: 4;
+}
+
+#IMG2 {
+position: absolute;
+    width: 150px;
+        margin-left: 20px;
+margin-top: 720px;
+z-index: 4;
+}
+
+#endereço {
+position: absolute;
+    width: 250px;
+        margin-left: 265px;
+margin-top: 750px;
+z-index: 4;
+}
+
+#contato {
+position: absolute;
+    width: 215px;
+        margin-left: 700px;
+margin-top: 750px;
+z-index: 4;
+}
+
+#atendimento {
+position: absolute;
+    width: 325px;
+        margin-left: 1100px;
+margin-top: 750px;
+z-index: 4;
+}
+
+#insta {
+position: absolute;
+    width: 55px;
+        margin-left: 550px;
+        margin-top: 90px;
+z-index: 70;
+transition: 0.3s;
+}
+
+#insta:hover {
+width: 60px;
+}
+
+#tiktok {
+position: absolute;
+    width: 50px;
+        margin-left: 674px;
+        margin-top: 85px;
+z-index: 70;
+transition: 0.3s;
+}
+
+#tiktok:hover {
+width: 55px;
+}
+
+#youtube {
+position: absolute;
+    width: 65px;
+        margin-left: 800px;
+        margin-top: 90px;
+z-index: 70;
+transition: 0.3s;
+}
+
+#youtube:hover {
+width: 70px;
+}
+
+
+.TEXTO1 {
+position: absolute;
+    left: 20px;
+        top: 150px;
+        font-size: 28px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.TEXTO2 {
+position: absolute;
+    left: 20px;
+        top: 270px;
+        font-size: 25px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.TEXTO3 {
+position: absolute;
+    left: 20px;
+        top: 390px;
+        font-size: 29px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.TEXTO4 {
+position: absolute;
+    top: 108px;
+        left: 400px;
+            width: 565px;
+        font-size: 7px;
+    font-family: sans-serif;
+color: #ffffff;
+z-index: 60;
+}
+
+.banner {
+position: absolute;
+    top: 0px;
+        left: 0px;
+            width: 1520px;
+        height: 80px;
+    background-color: rgb(7, 7, 121);
+z-index: 3;
+}
+
+.azul {
+position: absolute;
+    top: 110px;
+        left: 365px;
+            width: 560px;
+            height: 30px;
+        background-color: rgb(7, 7, 121);
+    z-index: 3;
+border-radius: 15px;
+}
+
+#inicio {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        position: absolute;
+            top: 23px;
+                left: 400px;
+                font-size: 28px;
+            z-index: 6;
+        text-decoration: none;
+    color: rgb(255, 255, 255);
+transition: 0.4s;
+}
+
+#inicio:hover {
+font-size: 31px;
+    color: rgb(19, 123, 241);
+}
+
+#provas {
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: absolute;
+        top: 23px;
+            left: 600px;
+            font-size: 28px;
+            z-index: 6;
+        text-decoration: none;
+    color: rgb(255, 255, 255);
+transition: 0.4s;
+}
+
+#provas:hover {
+font-size: 31px;
+    color: rgb(19, 123, 241);
+}
+
+#formularios {
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: absolute;
+        top: 23px;
+            left: 800px;
+            font-size: 28px;
+        z-index: 6;
+    text-decoration: none;
+color:rgb(255, 255, 255);
+transition: 0.4s;
+}
+
+#formularios:hover {
+font-size: 31px;
+    color: rgb(19, 123, 241);
+}
+
+#colaboradores {
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: absolute;
+        top: 23px;
+            left: 1050px;
+                font-size: 28px;
+                z-index: 6;
+            text-decoration: none;
+        color: rgb(255, 255, 255);
+transition: 0.4s;
+}
+
+#colaboradores:hover {
+font-size: 31px;
+    color: rgb(19, 123, 241);
+}
+
+.footer {
+position: absolute;
+    top: 680px;
+        left: 0px;
+            width: 1520px;
+                height: 220px;
+background-color: rgb(7, 7, 121);
+}
+
+.footer1 {
+position: absolute;
+    top: 640px;
+        left: 0px;
+            width: 1520px;
+                height: 40px;
+background-color: rgb(23, 51, 209);
+z-index: 3;
+}
+
+.carrossel {
+margin-top: 100px;
+    margin-left: 1035px;
+        width: 450px;
+            height: 320px;
+                position: absolute;
+                    overflow: hidden;
+}
+
+.carrossel img {
+width: 450px;
+    height: 320px;
+        position: absolute;
+            animation: fade-in 9s infinite;
+                border-radius: 15px;
+}
+.carrossel img:nth-child(1) {
+animation-delay: -6s;
+}
+
+.carrossel img:nth-child(2) {
+animation-delay: -3s;
+}
+
+.carrossel img:nth-child(3) {
+animation-delay: 0s;
+}
+
+@keyframes fade-in {
+0% { opacity: 0; }
+    33% { opacity: 1; }
+        66% { opacity: 0; }
+            100% { opacity: 0; }
+}
